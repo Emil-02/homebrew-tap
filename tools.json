@@ -1,0 +1,32 @@
+[
+  {
+    "name": "jaga",
+    "repo": "Emil-02/jaga",
+    "desc": "Check a repo for secrets, personal data, and health issues before deploy",
+    "binaries": ["jaga", "jaga-diff", "jaga-mcp"]
+  },
+  {
+    "name": "cekdulu",
+    "repo": "Emil-02/cekdulu",
+    "desc": "Check links, APKs, phone numbers, and bank accounts for scam signs",
+    "binaries": ["cekdulu"]
+  },
+  {
+    "name": "sensor",
+    "repo": "Emil-02/sensor",
+    "desc": "Mask Indonesian personal data in text, logs, and images before sharing",
+    "binaries": ["sensor"]
+  },
+  {
+    "name": "envboy",
+    "repo": "Emil-02/envboy",
+    "desc": "Back up, restore, and guard .env files across repos in one encrypted vault",
+    "binaries": ["envboy"]
+  },
+  {
+    "name": "netboy",
+    "repo": "Emil-02/netboy",
+    "desc": "Zero-dependency network reconnaissance and security audit",
+    "binaries": ["netboy"]
+  }
+]
