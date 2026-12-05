@@ -28,5 +28,11 @@
     "repo": "Emil-02/netboy",
     "desc": "Zero-dependency network reconnaissance and security audit",
     "binaries": ["netboy"]
+  },
+  {
+    "name": "skill-spruce",
+    "repo": "Emil-02/skill-spruce",
+    "desc": "Audit the quality of Agent Skills (SKILL.md) for AI coding agents",
+    "binaries": ["skill-spruce"]
   }
 ]

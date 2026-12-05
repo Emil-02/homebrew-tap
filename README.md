@@ -12,7 +12,7 @@ Or tap once and install by name:
 
 ```sh
 brew tap emil-02/tap
-brew install jaga cekdulu sensor envboy netboy
+brew install jaga cekdulu sensor envboy netboy skill-spruce
 ```
 
 | Formula | What it does |
@@ -22,6 +22,7 @@ brew install jaga cekdulu sensor envboy netboy
 | [`sensor`](https://github.com/Emil-02/sensor) | Mask Indonesian personal data (NIK, KK, NPWP, phone, bank account) in text, logs, and images. |
 | [`envboy`](https://github.com/Emil-02/envboy) | Back up, restore, and guard `.env` files across repos in one encrypted vault. |
 | [`netboy`](https://github.com/Emil-02/netboy) | Zero-dependency network reconnaissance and security audit. |
+| [`skill-spruce`](https://github.com/Emil-02/skill-spruce) | Audit the quality of Agent Skills (`SKILL.md`) for AI coding agents. |
 
 `gh-spruce` is a GitHub CLI extension, so install it with `gh extension install Emil-02/gh-spruce` instead.
 
