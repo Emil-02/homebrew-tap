@@ -39,10 +39,14 @@ jobs:
         run: scripts/test_formulae.sh
       - name: Commit and push
         if: steps.diff.outputs.changed == 'true'
+        # setup-homebrew menyiapkan ulang checkout tanpa kredensial dari
+        # actions/checkout, jadi push memakai token workflow secara eksplisit.
+        env:
+          GH_TOKEN: ${{ github.token }}
         # Commits are attributed to the repository owner so no bot shows up as a contributor.
         run: |
           git config user.name "Emil Rahmat"
           git config user.email "189325051+Emil-02@users.noreply.github.com"
           git add Formula
           git commit -m "chore: update formulae to the latest releases"
-          git push origin HEAD:main
+          git push "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:main
