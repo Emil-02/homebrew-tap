@@ -17,6 +17,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      # setup-homebrew mengembalikan checkout tap ke commit terakhir, jadi harus
+      # berjalan sebelum formula dibuat ulang agar perubahan tidak hilang.
+      - name: Set up Homebrew
+        uses: Homebrew/actions/setup-homebrew@b5774e604ae5b43db5b6eb59a831cb604f1ce660 # main
       - name: Regenerate formulae from the latest releases
         env:
           GITHUB_TOKEN: ${{ github.token }}
@@ -30,9 +34,6 @@ jobs:
             echo "changed=true" >> "$GITHUB_OUTPUT"
             git diff --stat -- Formula
           fi
-      - name: Set up Homebrew
-        if: steps.diff.outputs.changed == 'true'
-        uses: Homebrew/actions/setup-homebrew@b5774e604ae5b43db5b6eb59a831cb604f1ce660 # main
       - name: Test the updated formulae
         if: steps.diff.outputs.changed == 'true'
         run: scripts/test_formulae.sh
