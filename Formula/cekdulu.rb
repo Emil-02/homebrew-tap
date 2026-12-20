@@ -2,28 +2,28 @@
 class Cekdulu < Formula
   desc "Check links, APKs, phone numbers, and bank accounts for scam signs"
   homepage "https://github.com/Emil-02/cekdulu"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/Emil-02/cekdulu/releases/download/v0.1.0/cekdulu_0.1.0_darwin_arm64.tar.gz"
-      sha256 "0eb59e6aad7a8ce396994c84fd6594ec065a2200d0957e7f71ca27ebf0676c42"
+      url "https://github.com/Emil-02/cekdulu/releases/download/v0.1.1/cekdulu_0.1.1_darwin_arm64.tar.gz"
+      sha256 "f295c036699206d80402e2e872e72157c3cea33f208054d03d41fe98f1504d2c"
     end
     on_intel do
-      url "https://github.com/Emil-02/cekdulu/releases/download/v0.1.0/cekdulu_0.1.0_darwin_amd64.tar.gz"
-      sha256 "77d5e993fec7677aacd3c6801a15d1d18f0f6e96047d021160d9eff3e2017811"
+      url "https://github.com/Emil-02/cekdulu/releases/download/v0.1.1/cekdulu_0.1.1_darwin_amd64.tar.gz"
+      sha256 "d6331b8bedecf1b0bb7f11aeb6cb752fdadaefdd4ffe2b7c6eb6c957f8d9de44"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Emil-02/cekdulu/releases/download/v0.1.0/cekdulu_0.1.0_linux_arm64.tar.gz"
-      sha256 "2e937e7580c0fc0e4cc0df5f84f65cfd67278646478b77811875a2dbfebadc66"
+      url "https://github.com/Emil-02/cekdulu/releases/download/v0.1.1/cekdulu_0.1.1_linux_arm64.tar.gz"
+      sha256 "6fc1d19ab42b496a67baecc9106c2f61fd996b2c7177b0d9580c05d769e8bf6b"
     end
     on_intel do
-      url "https://github.com/Emil-02/cekdulu/releases/download/v0.1.0/cekdulu_0.1.0_linux_amd64.tar.gz"
-      sha256 "3b7be4e6a43d648279d2312c16e5eeec19de90ce866c399795e920ba4af99b61"
+      url "https://github.com/Emil-02/cekdulu/releases/download/v0.1.1/cekdulu_0.1.1_linux_amd64.tar.gz"
+      sha256 "55e455022607c7510f0014afca02b424a47704f71d5c3f913fa6506dc4bb4a35"
     end
   end
 
