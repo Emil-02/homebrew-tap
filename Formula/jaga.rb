@@ -2,28 +2,28 @@
 class Jaga < Formula
   desc "Check a repo for secrets, personal data, and health issues before deploy"
   homepage "https://github.com/Emil-02/jaga"
-  version "0.2.0"
+  version "0.2.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/Emil-02/jaga/releases/download/v0.2.0/jaga_0.2.0_darwin_arm64.tar.gz"
-      sha256 "b1f849ffe2a5feb5e1fdae5331bce19081e065916c6a7cc21f8c61930afb3975"
+      url "https://github.com/Emil-02/jaga/releases/download/v0.2.1/jaga_0.2.1_darwin_arm64.tar.gz"
+      sha256 "0258ef36b328fca9868a42a095e4712ef3c8baa36e7efeca2ce904484192a2f0"
     end
     on_intel do
-      url "https://github.com/Emil-02/jaga/releases/download/v0.2.0/jaga_0.2.0_darwin_amd64.tar.gz"
-      sha256 "a6ac295a0690b8bbfa896bbe3189968be612b76ade2e851a51fe7d72cde887a7"
+      url "https://github.com/Emil-02/jaga/releases/download/v0.2.1/jaga_0.2.1_darwin_amd64.tar.gz"
+      sha256 "4ba9272f12b07f735948bf357cb34fa5cb0c31d432c0c3cc93f9881bac7908ca"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Emil-02/jaga/releases/download/v0.2.0/jaga_0.2.0_linux_arm64.tar.gz"
-      sha256 "2f2f3460efd08342f0870068255070c38493a8b324a3d3289b30f75b68fb59f5"
+      url "https://github.com/Emil-02/jaga/releases/download/v0.2.1/jaga_0.2.1_linux_arm64.tar.gz"
+      sha256 "259b49b33f2a99c66b3a863c82dae11ff338473335ea8a6a77fc5876b515ac9a"
     end
     on_intel do
-      url "https://github.com/Emil-02/jaga/releases/download/v0.2.0/jaga_0.2.0_linux_amd64.tar.gz"
-      sha256 "2a292014c8e0523019a07c0f33d3e8688d941e31885c2d88011db1aa752cbde4"
+      url "https://github.com/Emil-02/jaga/releases/download/v0.2.1/jaga_0.2.1_linux_amd64.tar.gz"
+      sha256 "46f7ce07b00a843cdcb5d782b813c28f5b8b452d167f01c1bd901ae4d474b43d"
     end
   end
 
