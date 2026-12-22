@@ -2,28 +2,28 @@
 class Envboy < Formula
   desc "Back up, restore, and guard .env files across repos in one encrypted vault"
   homepage "https://github.com/Emil-02/envboy"
-  version "0.1.1"
+  version "0.1.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/Emil-02/envboy/releases/download/v0.1.1/envboy_0.1.1_darwin_arm64.tar.gz"
-      sha256 "6143f6b16da5e9195583656bf5db35ac72a4f060be198697ee224fa90063e54e"
+      url "https://github.com/Emil-02/envboy/releases/download/v0.1.2/envboy_0.1.2_darwin_arm64.tar.gz"
+      sha256 "a40d281705c4c89169e76177fc9418490d485fa83f00e19b5060a410f7745747"
     end
     on_intel do
-      url "https://github.com/Emil-02/envboy/releases/download/v0.1.1/envboy_0.1.1_darwin_amd64.tar.gz"
-      sha256 "89846469e55fd1d205fad7ee290bc378ca56fa7c2930eb1d7771d5b7e91ef432"
+      url "https://github.com/Emil-02/envboy/releases/download/v0.1.2/envboy_0.1.2_darwin_amd64.tar.gz"
+      sha256 "544a41a0db9f6bf4f5bba2e7baf503164199c48f660c48f2806325b0a8ca388e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Emil-02/envboy/releases/download/v0.1.1/envboy_0.1.1_linux_arm64.tar.gz"
-      sha256 "1ef8f55434420c179199f02f8143fdacbedfaeecdf9d1984d8add29b9b7599c7"
+      url "https://github.com/Emil-02/envboy/releases/download/v0.1.2/envboy_0.1.2_linux_arm64.tar.gz"
+      sha256 "8a9da2a0b891d70f2da7b0dd7d746bf0338a79f008f3bca3ae6e3d2cf2ac4896"
     end
     on_intel do
-      url "https://github.com/Emil-02/envboy/releases/download/v0.1.1/envboy_0.1.1_linux_amd64.tar.gz"
-      sha256 "bc1d3bbf9c1148cc8f17dd6142b737ec387259218c9c25bdcf279f262cb83df2"
+      url "https://github.com/Emil-02/envboy/releases/download/v0.1.2/envboy_0.1.2_linux_amd64.tar.gz"
+      sha256 "76998bab46d5fdf6ad4844a2b350b9aed6981ef3fd5bfa3ec5205dafb546afad"
     end
   end
 

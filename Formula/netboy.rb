@@ -2,28 +2,28 @@
 class Netboy < Formula
   desc "Zero-dependency network reconnaissance and security audit"
   homepage "https://github.com/Emil-02/netboy"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/Emil-02/netboy/releases/download/v0.1.0/netboy_0.1.0_darwin_arm64.tar.gz"
-      sha256 "0d4447dfdbb8a553d394136d902329dba7107b2cca70fc71403575031811c2ea"
+      url "https://github.com/Emil-02/netboy/releases/download/v0.1.1/netboy_0.1.1_darwin_arm64.tar.gz"
+      sha256 "dcf92ab9b8820f75c2a50c9879e407668d30bbcde7194e7c49b23c04cf26fa96"
     end
     on_intel do
-      url "https://github.com/Emil-02/netboy/releases/download/v0.1.0/netboy_0.1.0_darwin_amd64.tar.gz"
-      sha256 "f126bf6f413d47b601a948264e23a84edd48d348488b53a97dd999288af31309"
+      url "https://github.com/Emil-02/netboy/releases/download/v0.1.1/netboy_0.1.1_darwin_amd64.tar.gz"
+      sha256 "2a4c7d52cc343bd303762d1b6fc83e52f835d82acbc3f8dad767710ab0ea98ef"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Emil-02/netboy/releases/download/v0.1.0/netboy_0.1.0_linux_arm64.tar.gz"
-      sha256 "9f793a724d4c38222a58552430839c145f8e818d98c5e49e378376abda439e2e"
+      url "https://github.com/Emil-02/netboy/releases/download/v0.1.1/netboy_0.1.1_linux_arm64.tar.gz"
+      sha256 "d6a84d7c7ba12d8b6acfc91dc062641305ccea194fae8391ba05c281a2026eb9"
     end
     on_intel do
-      url "https://github.com/Emil-02/netboy/releases/download/v0.1.0/netboy_0.1.0_linux_amd64.tar.gz"
-      sha256 "f9076b02b6c482cd7c412b492647d0bb07ab0aba61687f1d65bfcf319ab78033"
+      url "https://github.com/Emil-02/netboy/releases/download/v0.1.1/netboy_0.1.1_linux_amd64.tar.gz"
+      sha256 "50985f31767b18ee4bb5e5343bdc4d59e1042a6eec70649d42c3a71703878547"
     end
   end
 

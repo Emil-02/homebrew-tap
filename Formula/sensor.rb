@@ -2,28 +2,28 @@
 class Sensor < Formula
   desc "Mask Indonesian personal data in text, logs, and images before sharing"
   homepage "https://github.com/Emil-02/sensor"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/Emil-02/sensor/releases/download/v0.1.0/sensor_0.1.0_darwin_arm64.tar.gz"
-      sha256 "5d1dab4c0e6c3ee643852d07ecaddcd0f9b0f1de2d4308fe7c614b32059e171d"
+      url "https://github.com/Emil-02/sensor/releases/download/v0.1.1/sensor_0.1.1_darwin_arm64.tar.gz"
+      sha256 "4c5d07388b32b3b3190f8f8c4137846e2b666c7fa8839c411286ecfbb2322fe4"
     end
     on_intel do
-      url "https://github.com/Emil-02/sensor/releases/download/v0.1.0/sensor_0.1.0_darwin_amd64.tar.gz"
-      sha256 "409143042bfb7180cb74d3febc023b64e80c50b235553dae81069973d3052088"
+      url "https://github.com/Emil-02/sensor/releases/download/v0.1.1/sensor_0.1.1_darwin_amd64.tar.gz"
+      sha256 "91b0dc734246b7bbd3596c7b26b391026d774be7281ccbd735c5f1ea7e5d3a5b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Emil-02/sensor/releases/download/v0.1.0/sensor_0.1.0_linux_arm64.tar.gz"
-      sha256 "7dec8ce82f8e2993afcacab4f75ba9caea044a2bbef94d87ac0aa9e75b65f2a0"
+      url "https://github.com/Emil-02/sensor/releases/download/v0.1.1/sensor_0.1.1_linux_arm64.tar.gz"
+      sha256 "40b5a6a8003a7f0ccd0bfdea85e60d68bb409fe1fdac75d6f6334c3d0c0ccd30"
     end
     on_intel do
-      url "https://github.com/Emil-02/sensor/releases/download/v0.1.0/sensor_0.1.0_linux_amd64.tar.gz"
-      sha256 "1146c9f25dfbd8f58b3dba11edcad0b6d842451498d93f8fbe5cb48812ca88d8"
+      url "https://github.com/Emil-02/sensor/releases/download/v0.1.1/sensor_0.1.1_linux_amd64.tar.gz"
+      sha256 "ed0f874b0cb99173ac4e8f7ba5a1774740f7406345d60a5d8fd1cf774a82a4c7"
     end
   end
 

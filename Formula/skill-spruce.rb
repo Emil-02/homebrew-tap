@@ -2,28 +2,28 @@
 class SkillSpruce < Formula
   desc "Audit the quality of Agent Skills (SKILL.md) for AI coding agents"
   homepage "https://github.com/Emil-02/skill-spruce"
-  version "0.2.0"
+  version "0.2.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/Emil-02/skill-spruce/releases/download/v0.2.0/skill-spruce_0.2.0_darwin_arm64.tar.gz"
-      sha256 "ff53c9aa01f6cedddb2c757144628c6608bc1ac60db66a4024150ad90339c772"
+      url "https://github.com/Emil-02/skill-spruce/releases/download/v0.2.1/skill-spruce_0.2.1_darwin_arm64.tar.gz"
+      sha256 "84d9c5e6e3cac247deadd963abccdbd9e130de46d68b2f6207b5c70363c16855"
     end
     on_intel do
-      url "https://github.com/Emil-02/skill-spruce/releases/download/v0.2.0/skill-spruce_0.2.0_darwin_amd64.tar.gz"
-      sha256 "e49e7ff7c5c8177183a0d6efd7684bd0fc34dbdaecd2003944b7b3384182668d"
+      url "https://github.com/Emil-02/skill-spruce/releases/download/v0.2.1/skill-spruce_0.2.1_darwin_amd64.tar.gz"
+      sha256 "8ae55c4f85e94c419801606babe1f1b8fbfb1783bd47b2e8390aab10164124bb"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Emil-02/skill-spruce/releases/download/v0.2.0/skill-spruce_0.2.0_linux_arm64.tar.gz"
-      sha256 "fa02852c1b5901b62e34412dee63f4a95b177ac8e93b27728448fb86b83bc24a"
+      url "https://github.com/Emil-02/skill-spruce/releases/download/v0.2.1/skill-spruce_0.2.1_linux_arm64.tar.gz"
+      sha256 "e0b7a2fb26ac57c64490cc67a11d36c8e29ccc30e9101fd36793155c5927c67f"
     end
     on_intel do
-      url "https://github.com/Emil-02/skill-spruce/releases/download/v0.2.0/skill-spruce_0.2.0_linux_amd64.tar.gz"
-      sha256 "777c84a024064dfc669e4a2b644c7d244197eab3033a184bb1f308dcb1a7d100"
+      url "https://github.com/Emil-02/skill-spruce/releases/download/v0.2.1/skill-spruce_0.2.1_linux_amd64.tar.gz"
+      sha256 "f894035bb8d219bcd5e938e64e3be3e45e1269edb490296a6d02ca88e60ffe45"
     end
   end
 
