@@ -33,7 +33,7 @@ The formulae are generated from each tool's latest GitHub release (`*_<os>_<arch
 - [`tools.json`](tools.json) lists the tools.
 - [`scripts/update_formulae.py`](scripts/update_formulae.py) writes `Formula/*.rb`.
 - The [update workflow](.github/workflows/update.yml) runs daily, installs and tests any formula that changed, then commits it.
-- The [test workflow](.github/workflows/test.yml) installs and tests every formula on Linux x86_64, Linux ARM64, and macOS ARM64.
+- The [test workflow](.github/workflows/test.yml) installs every formula on Linux x86_64, Linux ARM64, and macOS ARM64, checks the installed version against the release version in the formula, and runs `brew test`.
 
 To refresh by hand:
 
